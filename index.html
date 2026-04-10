@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YLTI 饮料人格测试</title>
+  <meta name="description" content="35 道单选题，测出你的人生是哪一款特调饮料。" />
+  <meta name="theme-color" content="#fff9f0" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="./data.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <div class="backdrop backdrop--one" aria-hidden="true"></div>
+  <div class="backdrop backdrop--two" aria-hidden="true"></div>
+  <div class="backdrop backdrop--grain" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">YLTI DRINK PERSONALITY TEST</p>
+        <h1 class="site-title">YLTI 饮料人格测试</h1>
+      </div>
+      <p class="site-subtitle">你的人生，是哪一款特调饮料？</p>
+    </header>
+
+    <main id="app" class="app-shell" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <span>题库与人格文案基于当前目录的源文件生成</span>
+      <span>单页静态站点，无需后端</span>
+    </footer>
+  </div>
+
+  <noscript>
+    <div class="noscript-card">
+      这个页面需要启用 JavaScript 才能运行人格测试。
+    </div>
+  </noscript>
+</body>
+</html>
